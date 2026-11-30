@@ -1,4 +1,4 @@
-package com.activemesa.solid.srp;
+package com.activemesa.solid.ocp;
 
 import java.util.List;
 import java.util.stream.Stream;
