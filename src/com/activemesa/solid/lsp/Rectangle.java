@@ -1,6 +1,8 @@
 package com.activemesa.solid.lsp;
 
 /// # ***Liskov Substitution Principle (LSP)***
+/// ***Interfaces should be a coherent logical unit that serves a specific***
+/// ***purposes and subclasses can implement fully***
 class Rectangle {
     protected int width;
     protected int height;
@@ -67,6 +69,7 @@ class Square extends Rectangle {
     }
 }
 
+/// ***Factory Design Pattern Example***
 class RectangleFactory {
 
     public static Rectangle newSquare(int side) {
