@@ -1,4 +1,4 @@
-package com.activemesa.solid.dip;
+package com.activemesa.solid.dip.example1;
 
 import org.javatuples.Triplet;
 
