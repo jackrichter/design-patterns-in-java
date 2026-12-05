@@ -2,6 +2,7 @@ package com.activemesa.solid.ocp.example2;
 
 import java.util.List;
 
+/// # ***Open/Close Principle (OCP)***
 interface Shape {
     public abstract double area();
 }
