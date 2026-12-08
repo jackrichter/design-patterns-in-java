@@ -1,6 +1,7 @@
 package com.activemesa.creational.singelton.eager;
 
 /// # ***Eager GoF Singleton Implementation***
+/// ***Observe: This solution is threadsafe by itself!***
 public class EagerSingletonGoF {
     private static final EagerSingletonGoF instance = new EagerSingletonGoF();
 
